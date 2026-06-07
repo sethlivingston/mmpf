@@ -1,11 +1,6 @@
 ---
 name: mmpf-complete
-description: >
-  Complete the current MMPF project. Archives artifacts for reference, resets
-  state for the next project. Can be used to finish a successful project or
-  to close one early. Trigger: "we're done", "complete the project", "wrap up",
-  "close this project", "mmpf-complete". Claude users can also invoke
-  `/mmpf-complete`.
+description: Complete the current MMPF project by archiving artifacts and resetting state for the next project.
 ---
 
 # mmpf-complete — Finish and Reset

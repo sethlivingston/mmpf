@@ -1,11 +1,6 @@
 ---
 name: mmpf-status
-description: >
-  Show current MMPF project state and what to do next. Use at the start of a
-  new session to resume work, or anytime to check progress. Reads .mmpf/STATE.md
-  and project artifacts to give a complete picture. Trigger: "what's next",
-  "where are we", "mmpf status", "resume", "mmpf-status". Claude users can also
-  invoke `/mmpf-status`.
+description: Show the current MMPF project state and next step when resuming work or checking progress.
 ---
 
 # mmpf-status — Where Are We, What's Next

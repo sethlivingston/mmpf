@@ -1,11 +1,6 @@
 ---
 name: mmpf-backlog
-description: >
-  Manage the MMPF backlog — capture ideas for future work, list pending items,
-  or promote an item to a new project. Use when you have an idea worth
-  remembering but don't want to act on it now. Trigger: "add to backlog",
-  "backlog", "save this idea", "what's in the backlog", "mmpf-backlog". Claude
-  users can also invoke `/mmpf-backlog`.
+description: Capture, review, and promote backlog ideas when work should be remembered now but handled later.
 ---
 
 # mmpf-backlog — Capture Ideas for Later

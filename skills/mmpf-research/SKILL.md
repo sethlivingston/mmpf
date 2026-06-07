@@ -1,11 +1,6 @@
 ---
 name: mmpf-research
-description: >
-  Investigate unknowns identified during discussion. Selects research strategies
-  based on discussion context, runs parallel subagents, and produces RESEARCH.md
-  with a summary and detailed findings. Trigger: "let's research", "investigate",
-  "I need to learn more", "mmpf-research". Claude users can also invoke
-  `/mmpf-research`.
+description: Investigate unknowns from discussion and produce RESEARCH.md with structured findings and recommendations.
 ---
 
 # mmpf-research — Investigate Unknowns

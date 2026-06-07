@@ -1,12 +1,6 @@
 ---
 name: mmpf-execute
-description: >
-  Execute a phase from the MMPF plan. Implements tasks with atomic commits,
-  TDD when appropriate, and subagent delegation. Writes DONE.md with
-  verification results on completion. Updates CLAUDE.md and /docs when
-  appropriate. Use --chain to run all remaining phases without pausing.
-  Trigger: "let's execute", "start phase", "build it", "execute all",
-  "mmpf-execute". Claude users can also invoke `/mmpf-execute`.
+description: Execute an MMPF phase with disciplined implementation, verification, and artifact updates.
 ---
 
 # mmpf-execute — Execute with Discipline

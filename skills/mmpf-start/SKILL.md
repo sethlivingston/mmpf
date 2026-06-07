@@ -1,11 +1,6 @@
 ---
 name: mmpf-start
-description: >
-  Start a new MMPF project and enter a freeform discussion. Use when beginning
-  a new initiative, feature, or investigation. Creates the .mmpf/ directory and
-  STATE.md, then opens a conversation to explore the problem space and narrow
-  scope. Trigger: "let's start a new project", "new mmpf project",
-  "mmpf-start". Claude users can also invoke `/mmpf-start`.
+description: Start a new MMPF project and enter freeform discussion mode for a new initiative, feature, or investigation.
 ---
 
 # mmpf-start — Start a New Project

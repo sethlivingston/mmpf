@@ -1,11 +1,6 @@
 ---
 name: mmpf-plan
-description: >
-  Derive requirements and create a phased execution plan. Use after discussion
-  or research to crystallize what we know into actionable work. Creates
-  REQUIREMENTS.md and per-phase PLAN.md files with verifiable truths. Trigger:
-  "let's plan", "ready to plan", "create a plan", "mmpf-plan". Claude users can
-  also invoke `/mmpf-plan`.
+description: Derive requirements and create a phased execution plan after discussion or research has clarified the work.
 ---
 
 # mmpf-plan — Plan from Knowledge
